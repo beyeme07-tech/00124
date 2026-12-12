@@ -1,5 +1,5 @@
 # ⚽ Günlük Futbol İçerikleri
-**Üretilme tarihi:** 12 December 2026, 09:19
+**Üretilme tarihi:** 12 December 2026, 22:50
 
 ---
 
@@ -8,62 +8,62 @@
 
 ---
 
-## 🗞️ Haber 1: Busy schedule exposes Liverpool squad - will they act in January?
+## 🗞️ Haber 1: Match of the Day
 *Kaynak: BBC Sport*
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chwamuf9BcdB3Q2XQXZwF, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chxebqr8sGb3FAa8W3YUB, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwamvUkbm6QJ1ABSCFtR, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chxebrd297zxYUX2cLZTv, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chwamw3yrnYhNYR7B1Xxd, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxebsSdies48v3Ho59iv, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
 
-## 🗞️ Haber 2: Maresca faces Chelsea reunion after bitter separation
+## 🗞️ Haber 2: Man City draw with Chelsea in six-goal thriller after late own goal
 *Kaynak: BBC Sport*
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chwamwewjd7UYGdb1kUai, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chxebt2c4joo7V8Zz3q12, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwamxFAYTyRXZJQ1tx4x, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxebtdZsYH4QsxVG71QG, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chwamxu79mxE7CHkF7JaS, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxebuFXPQL6HRKSy66xo, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
 
-## 🗞️ Haber 3: England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final
+## 🗞️ Haber 3: Ipswich drop into relegation zone as Newcastle cruise to victory
 *Kaynak: BBC Sport*
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChwamyVpd4cmchmYQHh51, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxebuqFZHAyjz9nR3WLQ, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chwamz8H2eTi6G4SBpC71, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011ChxebvRDucD9Y6YumrzQn, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chwan13qmgo5QeSQZ4wUg, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Chxebw3BcpogwsHfUK55G, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
