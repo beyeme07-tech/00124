@@ -1,5 +1,5 @@
 # ⚽ Günlük Futbol İçerikleri
-**Üretilme tarihi:** 16 December 2026, 20:46
+**Üretilme tarihi:** 16 December 2026, 23:55
 
 ---
 
@@ -13,17 +13,17 @@
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RLQ8X24HPhMkN5EBv, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqLcaHCL9HH1nWF2ev, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RMLC3rpNuugMBsWJt, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqMPDAXozWZ4sVZYPQ, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RMysrRnf6XpS24qQC, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqMzfpHifyYtae9U8m, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
@@ -33,37 +33,37 @@
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RNb68Lov4oB7bn6Q9, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqNc8WZz92vxx8ZSQq, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RPC4VGhbFsAkSH7RT, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqPAsCQeVjn5BigQEp, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RQ1B6jw4shSGiiw7A, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqPk6VwP459NsiJPZu, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
 
-## 🗞️ Haber 3: 'Nonsense' - clubs frustrated by potential Man City January transfers
+## 🗞️ Haber 3: 'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw
 *Kaynak: BBC Sport*
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RQfrUoyX6cDgLRY3b, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqQJaisDFQ3vQgkR2X, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RRJ4Yypf7uxiFrdkt, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqQtZ8wDjvMdnTn4nT, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits. (request_id: req_011Ci64RRtn84KdZmuXdkCsd, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011Ci6JqRTnPJvpkKcH992Fp, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
