@@ -1,5 +1,5 @@
 # ⚽ Günlük Futbol İçerikleri
-**Üretilme tarihi:** 23 December 2026, 14:30
+**Üretilme tarihi:** 23 December 2026, 18:39
 
 ---
 
@@ -8,62 +8,62 @@
 
 ---
 
-## 🗞️ Haber 1: The lost art of nicknames, and why Brazilians are dropping them
+## 🗞️ Haber 1: Who is in Ballon d'Or contention at halfway point?
 *Kaynak: BBC Sport*
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRZXLESYFBSco5z9y7, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NrQDm4rGD9mU5aWxK, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRaNgYdV73CobJXPR3, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NsTiEaUquWozBMhLs, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRbBYqLWQdwPx53Ueo, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NtYTLHQ7riBLkVkUE, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
 
-## 🗞️ Haber 2: Maresca happy with Donnarumma despite mistakes
+## 🗞️ Haber 2: Arsenal must 'minimise risk' to Saka - Arteta
 *Kaynak: BBC Sport*
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRbjHZyxhD7ZgpzcdM, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NuL5c8UT4MEjPUKg7, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRcH2PNyxphxr8iy71, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9Nv5E5GBFRXvmsCgYW, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRcqGNJYz61pYHQG8J, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NvvaECVgeEKPcDqaS, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
 
-## 🗞️ Haber 3: 'What happened to us can happen today' -  Man Utd's relegation warning
+## 🗞️ Haber 3: The lost art of nicknames, and why Brazilians are dropping them
 *Kaynak: BBC Sport*
 
 ### 📰 Haber Özeti
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRdNm4yf1hTSpbTWSt, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NwofH7TzenXKjmwLC, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 📊 İstatistik & Analiz
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpRdtmNmeryCPFaiRnC, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NxfVq3NfnCdTmQUHq, path: /v1/messages, type: invalid_request_error)
 ```
 
 ### 🔥 Ateşli Yorum
 ```
-İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiJpReUjeWCJn2YeLTbSM, path: /v1/messages, type: invalid_request_error)
+İçerik üretilemedi: 400 Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits from $5: https://platform.claude.com/buy_credits (request_id: req_011CiK9NyT8SJNkiFb9rJW8m, path: /v1/messages, type: invalid_request_error)
 ```
 
 ---
